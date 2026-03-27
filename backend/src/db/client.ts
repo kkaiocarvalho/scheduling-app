@@ -1,0 +1,10 @@
+import { Database } from 'bun:sqlite';
+import { mkdirSync } from 'node:fs';
+import { join } from 'node:path';
+
+const dataDir = join(process.cwd(), 'data');
+mkdirSync(dataDir, { recursive: true });
+
+export const db = new Database(join(dataDir, 'app.db'));
+db.exec('PRAGMA journal_mode = WAL;');
+db.exec('PRAGMA foreign_keys = ON;');

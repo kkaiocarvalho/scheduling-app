@@ -1,0 +1,16 @@
+{
+  "name": "scheduling-app-backend",
+  "type": "module",
+  "scripts": {
+  "dev": "bun --watch src/index.ts",
+  "start": "bun src/index.ts"
+},
+  "dependencies": {
+    "@elysiajs/cors": "^1.2.0",
+    "@elysiajs/jwt": "^1.2.0",
+    "@elysiajs/swagger": "^1.2.0",
+    "bcryptjs": "^2.4.3",
+    "dayjs": "^1.11.13",
+    "elysia": "^1.2.25"
+  }
+}
